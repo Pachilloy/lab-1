@@ -38,6 +38,7 @@ import pytest
         (-45, 30, -46, 30, 180),
         (-46, 30, -45, 30, 0),
     ],
+    ids=["east", "west", "north", "south", "south_southern_hemisphere", "north_southern_hemisphere"],
 )
 def test_calculate_azimuth_data_driven_tests_returns_expected_results(
     lat1, lon1, lat2, lon2, expected
